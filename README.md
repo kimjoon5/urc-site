@@ -1,5 +1,7 @@
 # URC 사이트
 
+> 현재 운영·수정·배포·도메인 인수인계의 기준 문서는 [URC_SITE_HANDOVER.md](URC_SITE_HANDOVER.md)입니다. 이 README의 기존 설명에는 GitHub Pages, 강제 섹션 스크롤 등 현재와 다른 과거 정보가 포함될 수 있으므로, 실제 작업 전에는 반드시 인수인계 문서를 먼저 확인하세요.
+
 연세대학교 도시공학과 대체투자학회 URC 홈페이지. 빌드 도구 없이 정적 HTML/CSS/JS로만 구성되어 GitHub Pages에 바로 올라갑니다.
 
 ## 페이지
