@@ -294,6 +294,7 @@
           "role": null,
           "dept": "도시공학과 19",
           "careers": [
+            "UAMCO",
             "삼천리자산운용",
             "삼덕회계법인"
           ],
@@ -419,6 +420,7 @@
           "role": "부회장",
           "dept": "도시공학과 21",
           "careers": [
+            "한화손해보험",
             "우리은행"
           ],
           "photo": "assets/img/member-5th-02.jpg"
